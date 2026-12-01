@@ -15,6 +15,7 @@
   "BPV3163": "https://softis.ua/image/catalog/imported/v3163-kilceuschilnjujucheclack_o-ring019_-800x800.png",
   "BPV3003": "https://www.puredirectusa.com/cdn/shop/files/V3003.1_1200x1200.jpg?v=1777791627",
   "BPV3011": "https://www.gapswater.co.uk/cdn/shop/files/v30111_7174fa64-00fb-4316-9624-91bd33b63b71.jpg?crop=center&height=1200&v=1747324074&width=1200",
+  "BPV3407": "https://www.gapswater.co.uk/cdn/shop/files/v30111_7174fa64-00fb-4316-9624-91bd33b63b71.jpg?crop=center&height=1200&v=1747324074&width=1200",
   "BPV3005": "https://www.isopurewater.com/cdn/shop/files/Screenshot_2025-10-07_094936_1200x1200.png?v=1759855851",
   "BPV3004": "https://www.softenerparts.com/assets/images/photos/V3004-4.jpg",
   "BPV3150": "https://www.aquatell.ca/cdn/shop/files/ClackV3150SplitRingRetainer_5000x.png?v=1756130433",
